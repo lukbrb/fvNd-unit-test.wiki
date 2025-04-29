@@ -111,63 +111,21 @@ fv2d_data_e = Fv2DH5(fv2d_data_path/"run_brio_wu_euler.h5", reshape=True)
 Nous traçons les résultats obtenus pour les différentes solveurs, en utilisant dans chaque cas une $CFL=0.4$, $N_x=512$ et $t_{fin}=2.0$.
 
     
-![png](1D_Problems_files/1D_Problems_14_0.png)
+![Brio and Wu Test density profile at t=0.2](imgs/brio_wu_rho.png)
+![Brio and Wu Test pressure profile at t=0.2](imgs/brio_wu_p.png)
+![Brio and Wu Test x-velocity profile at t=0.2](imgs/brio_wu_vx.png)
+![Brio and Wu Test y-velocity profile at t=0.2](imgs/brio_wu_vy.png)
+![Brio and Wu Test B_y profile at t=0.2](imgs/brio_wu_by.png)
     
-
-
-
-    
-![png](1D_Problems_files/1D_Problems_14_1.png)
-    
-
-
-
-    
-![png](1D_Problems_files/1D_Problems_14_2.png)
-    
-
-
-
-    
-![png](1D_Problems_files/1D_Problems_14_3.png)
-    
-
-
-
-    
-![png](1D_Problems_files/1D_Problems_14_4.png)
-    
-
 
 ### Analyse d'erreurs
 
 
 Ci-dessous nous traçons les erreurs absolues des solveurs fv2d par rapport à la solution de référence donnée par Athena++. Sont également données les normes $L_2$.
 
-    
-![png](1D_Problems_files/1D_Problems_17_0.png)
-    
-
-
-
-    
-![png](1D_Problems_files/1D_Problems_17_1.png)
-    
-
-
-
-    
-![png](1D_Problems_files/1D_Problems_17_2.png)
-    
-
-
-
-    
-![png](1D_Problems_files/1D_Problems_17_3.png)
-    
-
-
-
-    
-![png](1D_Problems_files/1D_Problems_17_4.png)
-    
+![Absolute error on the density profile at t=0.2](imgs/brio_wu_err_rho.png)
+![Brio and Wu Test pressure profile at t=0.2](imgs/brio_wu_err_p.png)
+![Brio and Wu Test x-velocity profile at t=0.2](imgs/brio_wu_err_vx.png)
+![Brio and Wu Test y-velocity profile at t=0.2](imgs/brio_wu_err_vy.png)
+![Brio and Wu Test B_y profile at t=0.2](imgs/brio_wu_err_by.png)
+Ò

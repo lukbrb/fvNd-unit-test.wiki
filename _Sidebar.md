@@ -1,11 +1,11 @@
-## [Accueil](./Home.md)
+## [[Home]]
 ### 1D Tests
-- [Dai and Woodward](notfound.md)
-- [Brio and Wu - first test](n_wu.md)
+- [[Dai and Woodward]](notfound.md)
+- [Brio and Wu - first test](./brio_wu.md)
 - [Brio and Wu - second test](notfound.md)
-- [Slow Rarefaction](notfound.md)
-- [First Expansion](notfound.md)
-- [Second Expansion](notfound.md)
+- [[Slow Rarefaction|notfound.md]]
+- [[First Expansion|./notfound.md]]
+- [[Second Expansion|notfound]]
 - [Shu-Osher](notfound.md)
 
 ### 2D Tests
