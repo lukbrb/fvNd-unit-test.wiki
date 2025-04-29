@@ -1,25 +1,25 @@
-## 1. 1D Tests
-### 1.1 Dai and Woodward
-### 1.2 Brio and Wu - first test
-### 1.3 Brio and Wu - second test
-### 1.4 Slow Rarefaction
-### 1.5 First Expansion
-### 1.6 Second Expansion
-### 1.7 Shu-Osher
+### 1D Tests
+- [Dai and Woodward](utils/notfound.md)
+- [Brio and Wu - first test](utils/notfound.md)
+- [Brio and Wu - second test](utils/notfound.md)
+- [Slow Rarefaction](utils/notfound.md)
+- [First Expansion](utils/notfound.md)
+- [Second Expansion](utils/notfound.md)
+- [Shu-Osher](utils/notfound.md)
 
-## 2. 2D Tests
-### 2.1 Rotated Shock Tube
-### 2.2 Orszag-Tang Vortex
-### 2.3 MHD Blast - Standard Configuration
-### 2.4 MHD Blast - low $\beta$
-### 2.5 MHD Rotor
-### 2.6 Loop Advection
-### 2.7 MHD Isodensity 2D Vortex
-### 2.8 Circularly Polarized Alfvén Wave
-### 2.9 Advected Orszag-Tang Vortex
-### 2.10 Current Sheet
+### 2D Tests
+- [Rotated Shock Tube](utils/notfound.md)
+- [Orszag-Tang Vortex](utils/notfound.md)
+- [MHD Blast - Standard Configuration](utils/notfound.md)
+- [MHD Blast - low $\beta$](utils/notfound.md)
+- [MHD Rotor](utils/notfound.md)
+- [Loop Advection](utils/notfound.md)
+- [MHD Isodensity 2D Vortex](utils/notfound.md)
+- [Circularly Polarized Alfvén Wave](utils/notfound.md)
+- [Advected Orszag-Tang Vortex](utils/notfound.md)
+- [Current Sheet](utils/notfound.md)
 
-## 3. 3D Tests
-### 3.1 MHD Blast
-### 3.2 Circularly Polarized Alfvén Wave
+### 3. 3D Tests
+- [MHD Blast](utils/notfound.md)
+- [Circularly Polarized Alfvén Wave](utils/notfound.md)
  

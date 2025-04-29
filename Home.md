@@ -9,9 +9,9 @@ Résultats et description des tests unitaires réalisés avec les codes [fv1d](h
 ## fv2d
 
 Les tests unitaires effectués pour la MHD :
-- [Le tube à choc de Sod magnétique](fv2d/sod/)
-- [Le vortex de Orszag-Tang](fv2d/orszag-tang/)
-- [L'instabilité de Kelvin-Helmohltz](fv2d/kelvin-helmholtz/)
+- [Le tube à choc de Sod magnétique](./brio_wu.md)
+- [Le vortex de Orszag-Tang](utils/notfound.md)
+- [L'instabilité de Kelvin-Helmohltz](utils/notfound.md)
 
 ## fv3d
 
