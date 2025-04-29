@@ -115,7 +115,7 @@ Nous traçons les résultats obtenus pour les différentes solveurs, en utilisan
 ![Brio and Wu Test pressure profile at t=0.2](imgs/brio_wu_p.png)
 ![Brio and Wu Test x-velocity profile at t=0.2](imgs/brio_wu_vx.png)
 ![Brio and Wu Test y-velocity profile at t=0.2](imgs/brio_wu_vy.png)
-![Brio and Wu Test B_y profile at t=0.2](imgs/brio_wu_by.png)
+![Brio and Wu Test B_y profile at t=0.2](imgs/brio_wu_By.png)
     
 
 ### Analyse d'erreurs
@@ -127,5 +127,4 @@ Ci-dessous nous traçons les erreurs absolues des solveurs fv2d par rapport à l
 ![Brio and Wu Test pressure profile at t=0.2](imgs/brio_wu_err_p.png)
 ![Brio and Wu Test x-velocity profile at t=0.2](imgs/brio_wu_err_vx.png)
 ![Brio and Wu Test y-velocity profile at t=0.2](imgs/brio_wu_err_vy.png)
-![Brio and Wu Test B_y profile at t=0.2](imgs/brio_wu_err_by.png)
-Ò
+![Brio and Wu Test B_y profile at t=0.2](imgs/brio_wu_err_By.png)
