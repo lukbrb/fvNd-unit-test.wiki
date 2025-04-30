@@ -128,3 +128,7 @@ Ci-dessous nous traçons les erreurs absolues des solveurs fv2d par rapport à l
 ![Brio and Wu Test x-velocity profile at t=0.2](imgs/brio_wu_err_vx.png)
 ![Brio and Wu Test y-velocity profile at t=0.2](imgs/brio_wu_err_vy.png)
 ![Brio and Wu Test B_y profile at t=0.2](imgs/brio_wu_err_By.png)
+
+Finalement, nous regardons la convergence de nos solveurs en fonction du nombre de cellules. Sont tracés ici les résultats obtenus pour $\rho$ avec les solveurs **HLLD** et **Cinq Ondes** et, $N_x = (32, 64, 128, 256, 512)$. Nous avons aussi fait varier le schéma temporel.
+
+![Brio and Wu Test Error Convergence](imgs/brio_wu_errconv_rho.png)
