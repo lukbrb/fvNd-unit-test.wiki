@@ -1,5 +1,7 @@
 ## [[Accueil|Home]]
+
 ### 1D Tests
+
 - [[Dai and Woodward|notfound]]
 - [[Brio and Wu - first test|brio_wu]]
 - [[Brio and Wu - second test|notfound]]
@@ -9,8 +11,9 @@
 - [[Shu-Osher|notfound]]
 
 ### 2D Tests
+
 - [[Rotated Shock Tube|notfound]]
-- [[Orszag-Tang Vortex|notfound]]
+- [[Orszag-Tang Vortex]]
 - [[MHD Blast - Standard Configuration|notfound]]
 - [[MHD Blast - low $\beta$|notfound]]
 - [[MHD Rotor|notfound]]
@@ -21,6 +24,6 @@
 - [[Current Sheet|notfound]]
 
 ### 3. 3D Tests
+
 - [[MHD Blast|notfound]]
 - [[Circularly Polarized Alfvén Wave|notfound]]
- 
