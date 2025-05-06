@@ -90,6 +90,12 @@ fv2d_data_e = Fv2DH5(fv2d_data_path/"run_brio_wu_euler.h5", reshape=True) # fv2d
 fv2d_data_nodc = Fv2DH5(fv2d_data_path/"run_brio_wu_nodc.h5", reshape=True) # fv2d outputs are 2D; we select only a slice along x
 ```
 
+![Brio-Wu density profile at t=0.2](imgs/brio_wu_rho.png)
+![Brio and Wu Test pressure profile at t=0.2](imgs/brio_wu_p.png)
+![Brio and Wu Test x-velocity profile at t=0.2](imgs/brio_wu_vx.png)
+![Brio and Wu Test y-velocity profile at t=0.2](imgs/brio_wu_vy.png)
+![Brio and Wu Test B_y profile at t=0.2](imgs/brio_wu_By.png)
+
 ## Error Analysis
 
 ```python
