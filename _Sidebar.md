@@ -2,7 +2,7 @@
 
 ### 1D Tests
 
-- [[Dai and Woodward|notfound]]
+- [[Dai and Woodward]]
 - [[Brio and Wu - first test]]
 - [[Brio and Wu - second test]]
 - [[Slow Rarefaction|notfound]]
