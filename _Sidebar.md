@@ -8,7 +8,7 @@
 - [[Slow Rarefaction|notfound]]
 - [[First Expansion|notfound]]
 - [[Second Expansion|notfound]]
-- [[Shu-Osher|notfound]]
+- [[Shu-Osher]]
 
 ### 2D Tests
 
